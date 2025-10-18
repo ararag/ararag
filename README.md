@@ -1,4 +1,7 @@
 ## Hi there 👋
+🌱 I’m currently learning to use GitHub.
+
+🔭 Currently working with PowerShell scripting
 
 <!--
 **ararag/ararag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
